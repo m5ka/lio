@@ -31,19 +31,19 @@
   <screenshots>
     <screenshot type="default">
       <caption>An album, with its tracks and the player bar</caption>
-      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/main/data/screenshots/album.png</image>
+      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/v0.1.0/data/screenshots/album.png</image>
     </screenshot>
     <screenshot>
       <caption>Home: recently added, recently played and most played albums</caption>
-      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/main/data/screenshots/home.png</image>
+      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/v0.1.0/data/screenshots/home.png</image>
     </screenshot>
     <screenshot>
       <caption>Now Playing, with the cover and playback controls</caption>
-      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/main/data/screenshots/now-playing.png</image>
+      <image type="source" width="1100" height="760">https://raw.githubusercontent.com/m5ka/lio/v0.1.0/data/screenshots/now-playing.png</image>
     </screenshot>
     <screenshot>
       <caption>The album page on a phone</caption>
-      <image type="source" width="360" height="720">https://raw.githubusercontent.com/m5ka/lio/main/data/screenshots/mobile.png</image>
+      <image type="source" width="360" height="720">https://raw.githubusercontent.com/m5ka/lio/v0.1.0/data/screenshots/mobile.png</image>
     </screenshot>
   </screenshots>
   <launchable type="desktop-id">@app_id@.desktop</launchable>
@@ -63,7 +63,7 @@
     <color type="primary" scheme_preference="dark">#5c2a4a</color>
   </branding>
   <releases>
-    <release version="0.1.0" date="2026-10-25">
+    <release version="0.1.0" date="2026-12-09">
       <description>
         <p>First release.</p>
       </description>
