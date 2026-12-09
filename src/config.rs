@@ -54,7 +54,8 @@ pub fn is_devel() -> bool {
     PROFILE == "Devel"
 }
 
-/// MPRIS bus name suffix (`org.mpris.MediaPlayer2.<this>`).
+/// MPRIS bus name suffix (`org.mpris.MediaPlayer2.<this>`). The app ID, because
+/// Flatpak lets an app own `org.mpris.MediaPlayer2.<app id>` without a permission.
 pub fn mpris_name() -> &'static str {
-    if is_devel() { "lio.Devel" } else { "lio" }
+    APP_ID
 }

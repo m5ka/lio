@@ -11,7 +11,7 @@ use zbus::zvariant::{OwnedValue, Value};
 
 use crate::common;
 
-const BUS_NAME: &str = "org.mpris.MediaPlayer2.lio.Devel";
+const BUS_NAME: &str = "org.mpris.MediaPlayer2.dev.m5ka.Lio.Devel";
 const PLAYER: &str = "org.mpris.MediaPlayer2.Player";
 
 struct App(Child);

@@ -20,4 +20,4 @@ python3 flatpak-cargo-generator.py Cargo.lock -o build-aux/cargo-sources.json
 
 (`flatpak-cargo-generator.py` comes from https://github.com/flatpak/flatpak-builder-tools/tree/master/cargo)
 
-The glycin image loaders are part of the GNOME 49 runtime, so no extra module is needed for them.
+The glycin image loaders are part of the GNOME 51 runtime, so no extra module is needed for them.

@@ -33,8 +33,7 @@ fn repeat_for(status: LoopStatus) -> &'static str {
     }
 }
 
-/// Starts the MPRIS server on bus name `org.mpris.MediaPlayer2.lio` (`.lio.Devel` for
-/// development builds).
+/// Starts the MPRIS server on bus name `org.mpris.MediaPlayer2.<app id>`.
 pub fn setup(app: &LioApplication, controller: &PlaybackController) {
     let app = app.clone();
     let controller = controller.clone();
